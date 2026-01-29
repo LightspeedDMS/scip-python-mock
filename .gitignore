@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# CIDX
+.code-indexer/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# TDD Guard
+.claude/
